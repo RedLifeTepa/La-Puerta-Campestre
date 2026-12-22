@@ -5,7 +5,9 @@
     "address": "Sr. Cura Salvador Zúñiga 377, Periférico Nte., Tepatitlán, Jalisco",
     "hours": "Todos los días 12:30 pm a 8:00 pm",
     "phone": "378 186 5839",
-    "whatsapp": "523781865839"
+    "whatsapp": "523781865839",
+    "heroImage": "https://lh3.googleusercontent.com/d/1qqGretYOgnD0LNpp4urEo5Ip9klrcu-q=w1200",
+    "driveFolder": "https://drive.google.com/drive/folders/1qBMexZjcSwdLcAPxM_xVqM4_cNJOQKiK"
   },
   "categories": [
     "Entradas",
@@ -412,37 +414,95 @@
       "name": "Aqui mis chicharrones truenan",
       "description": "Chicharrón de rib eye con guacamole, puré de papa rústico, esquite y salsa negra de la casa.",
       "tag": "Favorito",
-      "image": "images/destacado-chicharron-rib-eye.jpg"
+      "image": "https://lh3.googleusercontent.com/d/1qqGretYOgnD0LNpp4urEo5Ip9klrcu-q=w1200"
     },
     {
       "name": "Pulpo camotón",
       "description": "Pulpo a la parrilla sobre cremoso camotón, granos dorados y toque ahumado.",
       "tag": "Favorito",
-      "image": "images/destacado-pulpo-camoton.jpg"
+      "image": "https://lh3.googleusercontent.com/d/1PV6q_yHUoNLPb5ysQo5_j3YqStB5jgy-=w1200"
     },
     {
       "name": "Rib Eye",
       "description": "Corte al Josper, jugoso y al punto, con aroma ahumado y hierbas frescas.",
       "tag": "Favorito",
-      "image": "images/destacado-rib-eye.webp"
+      "image": "https://lh3.googleusercontent.com/d/1z9nWdi0IQDOc9g8W97-Z2cXB9rBCnnC2=w1200"
     },
     {
       "name": "Aguachile verde",
       "description": "Camarón fresco en aguachile verde picante, pepino, cebolla morada y aguacate.",
       "tag": "Picoso",
-      "image": "images/destacado-aguachile-verde.jpeg"
+      "image": "https://lh3.googleusercontent.com/d/19E2i8eyRditmKBpAWXXxkreG5lGkaYgn=w1200"
     },
     {
       "name": "Mocktail jardín silvestre",
       "description": "Frutos rojos y albahaca.",
       "tag": "Favorito",
-      "image": "images/destacado-mocktail-jardin.jpeg"
+      "image": "https://lh3.googleusercontent.com/d/1nJpgtY8UgxWsyS0sBFMKSth_bgE5cw6u=w1200"
     },
     {
       "name": "Mezcalina Porfirio",
       "description": "Mezcal, jamaica, cítricos y sal de gusano.",
       "tag": "Favorito",
-      "image": "images/destacado-mezcalina-porfirio.jpeg"
+      "image": "https://lh3.googleusercontent.com/d/1GBKUJTn-gFMoy1-qR52ADOjHWtDgpvIp=w1200"
+    }
+  ],
+  "gallery": [
+    {
+      "name": "destacado-chicharron-rib-eye.jpg",
+      "image": "https://lh3.googleusercontent.com/d/1qqGretYOgnD0LNpp4urEo5Ip9klrcu-q=w1200"
+    },
+    {
+      "name": "destacado-pulpo-camoton.jpg",
+      "image": "https://lh3.googleusercontent.com/d/1PV6q_yHUoNLPb5ysQo5_j3YqStB5jgy-=w1200"
+    },
+    {
+      "name": "destacado-rib-eye.webp",
+      "image": "https://lh3.googleusercontent.com/d/1z9nWdi0IQDOc9g8W97-Z2cXB9rBCnnC2=w1200"
+    },
+    {
+      "name": "destacado-aguachile-verde.jpeg",
+      "image": "https://lh3.googleusercontent.com/d/19E2i8eyRditmKBpAWXXxkreG5lGkaYgn=w1200"
+    },
+    {
+      "name": "destacado-mocktail-jardin.jpeg",
+      "image": "https://lh3.googleusercontent.com/d/1nJpgtY8UgxWsyS0sBFMKSth_bgE5cw6u=w1200"
+    },
+    {
+      "name": "destacado-mezcalina-porfirio.jpeg",
+      "image": "https://lh3.googleusercontent.com/d/1GBKUJTn-gFMoy1-qR52ADOjHWtDgpvIp=w1200"
+    },
+    {
+      "name": "mixologia-1.jpg",
+      "image": "https://lh3.googleusercontent.com/d/1KLaYPuQ7FSrQEqUgI94VM3K1hCnqf9UT=w1200"
+    },
+    {
+      "name": "mixologia-2.png",
+      "image": "https://lh3.googleusercontent.com/d/13QJgCBeM7wfXhfWt56Vy_PCrUvgjwYvC=w1200"
+    },
+    {
+      "name": "nosotros-cortes-josper.png",
+      "image": "https://lh3.googleusercontent.com/d/1-GX0QkIJt0ds3ryFRX6HeEG7ktKIyNL_=w1200"
+    },
+    {
+      "name": "nosotros-eventos.png",
+      "image": "https://lh3.googleusercontent.com/d/1D_qyAWbOIoUKwL8Tif5jqJn-en-JTf9M=w1200"
+    },
+    {
+      "name": "nosotros-historia.jpeg",
+      "image": "https://lh3.googleusercontent.com/d/1Cj4liV5-D-c2h9CA0DUeaFQa3j73o2-B=w1200"
+    },
+    {
+      "name": "nosotros-mision.jpg",
+      "image": "https://lh3.googleusercontent.com/d/1Y-KGf42TG8-X_t7TfGwkz0Do4oMpFrGj=w1200"
+    },
+    {
+      "name": "nosotros-mixologia.png",
+      "image": "https://lh3.googleusercontent.com/d/12hzIaNhqw2f_8gDWKglzo7DXb4b9U5-Z=w1200"
+    },
+    {
+      "name": "nosotros-naturaleza.png",
+      "image": "https://lh3.googleusercontent.com/d/1IlMfyxpDV2L-o5A8ot0QckyGuQQskSme=w1200"
     }
   ]
 }
