@@ -6,8 +6,9 @@
     "hours": "Todos los días 12:30 pm a 8:00 pm",
     "phone": "378 186 5839",
     "whatsapp": "523781865839",
-    "heroImage": "https://lh3.googleusercontent.com/d/1qqGretYOgnD0LNpp4urEo5Ip9klrcu-q=w1200",
-    "driveFolder": "https://drive.google.com/drive/folders/1qBMexZjcSwdLcAPxM_xVqM4_cNJOQKiK"
+    "heroImage": "https://lh3.googleusercontent.com/d/1TD5iZFhQ6X6Sf2014KNxaIDp7fz-L-9g=w1200",
+    "driveFolder": "https://drive.google.com/drive/folders/1qBMexZjcSwdLcAPxM_xVqM4_cNJOQKiK",
+    "logoImage": "https://lh3.googleusercontent.com/d/13QJgCBeM7wfXhfWt56Vy_PCrUvgjwYvC=w1200"
   },
   "categories": [
     "Entradas",
@@ -612,7 +613,7 @@
       "tag": "",
       "featured": true,
       "active": true,
-      "image": ""
+      "image": "https://lh3.googleusercontent.com/d/1PV6q_yHUoNLPb5ysQo5_j3YqStB5jgy-=w1200"
     },
     {
       "id": 45,
@@ -651,7 +652,7 @@
       "tag": "",
       "featured": true,
       "active": true,
-      "image": ""
+      "image": "https://lh3.googleusercontent.com/d/1z9nWdi0IQDOc9g8W97-Z2cXB9rBCnnC2=w1200"
     },
     {
       "id": 48,
@@ -3179,6 +3180,98 @@
     {
       "name": "nosotros-naturaleza.png",
       "image": "https://lh3.googleusercontent.com/d/1IlMfyxpDV2L-o5A8ot0QckyGuQQskSme=w1200"
+    },
+    {
+      "name": "inicio-menu-infantil.jpeg",
+      "image": "https://lh3.googleusercontent.com/d/1YWGid_hjU8Ae3Z3LZCMy0sqpk3bRtKmZ=w1200"
+    },
+    {
+      "name": "inicio-parrilla-cerveza.jpeg",
+      "image": "https://lh3.googleusercontent.com/d/13euITxRxH7mVXDM_NUyu_HRLVpjtwFSB=w1200"
+    },
+    {
+      "name": "inicio-mariscos.jpeg",
+      "image": "https://lh3.googleusercontent.com/d/1tCt3Lmtpu5QOvCzc4mxtGpottaUg6Yto=w1200"
+    },
+    {
+      "name": "inicio-bebidas.jpeg",
+      "image": "https://lh3.googleusercontent.com/d/1QaQCQRQkLiKxOSpDAnpYaahsZZ7p4K5f=w1200"
+    },
+    {
+      "name": "nosotros-valores-694ee56a.jpg",
+      "image": "https://lh3.googleusercontent.com/d/1wumam7CF2afcEQVwh7CtC8HOjGohjeUi=w1200"
+    },
+    {
+      "name": "nosotros-experiencias-6952ca3e.webp",
+      "image": "https://lh3.googleusercontent.com/d/1XKp1ddZjjj5pMxmOx0qDUd4HMiIgbe3o=w1200"
+    },
+    {
+      "name": "testimonio-diego-693c9aef.jpg",
+      "image": "https://lh3.googleusercontent.com/d/15h0nyAuoo6yI00aja0nv7ymH8QS14K2z=w1200"
+    },
+    {
+      "name": "testimonio-diego-logo-693c9abd.png",
+      "image": "https://lh3.googleusercontent.com/d/1cN4Q2zZzvoVYE4oCibN3A083Xk1hXSjU=w1200"
+    },
+    {
+      "name": "testimonio-ashwin-693c9c3c.png",
+      "image": "https://lh3.googleusercontent.com/d/1YcYLMFFcuSgLezvo_ZfDBol3FBZ0CDaA=w1200"
+    },
+    {
+      "name": "testimonio-ashwin-logo-693c9bee.png",
+      "image": "https://lh3.googleusercontent.com/d/1kcxTounxTLC36N0qYXOTv3Gsk7jE6I_o=w1200"
+    },
+    {
+      "name": "testimonio-rubi-695c2af1.jpg",
+      "image": "https://lh3.googleusercontent.com/d/15EmzNv8zFih-lviXC0MTToNcpQ8bobp5=w1200"
+    },
+    {
+      "name": "testimonio-rubi-logo-695c2b27.jpg",
+      "image": "https://lh3.googleusercontent.com/d/1z9z8M5uz4xZ3ApHxcSJN3M7CyR7k174D=w1200"
+    },
+    {
+      "name": "lugar-arco-695410c6a.webp",
+      "image": "https://lh3.googleusercontent.com/d/1TD5iZFhQ6X6Sf2014KNxaIDp7fz-L-9g=w1200"
+    },
+    {
+      "name": "lugar-arco-695410c6b.webp",
+      "image": "https://lh3.googleusercontent.com/d/1aaVqU4yOs9j24J-yTx_CZjprhUcgcXK-=w1200"
+    },
+    {
+      "name": "lugar-interior-695410c6c.webp",
+      "image": "https://lh3.googleusercontent.com/d/131qetTmykamNuFt3VN2JafpGg7NyGOwD=w1200"
+    },
+    {
+      "name": "lugar-terraza-6994b66e.jpg",
+      "image": "https://lh3.googleusercontent.com/d/1pwZ0no94zJQlwPs8LiIV3Q6q_Ni4hUgQ=w1200"
+    },
+    {
+      "name": "lugar-comedor-terraza-6994b731.jpeg",
+      "image": "https://lh3.googleusercontent.com/d/1I-EbJaFrZaCkeNVW0-juPt2OsTRPzpMn=w1200"
+    },
+    {
+      "name": "lugar-cabana1-6994bcef.jpeg",
+      "image": "https://lh3.googleusercontent.com/d/1iA5-Eco58d9EvBWIOvtu0mlNv3Sps1al=w1200"
+    },
+    {
+      "name": "lugar-cabana2-6994b8f2.jpeg",
+      "image": "https://lh3.googleusercontent.com/d/1RcoN1tAO6geiDX90q9fxjDpiEqtmzv36=w1200"
+    },
+    {
+      "name": "lugar-pergola-6994bc8a.jpeg",
+      "image": "https://lh3.googleusercontent.com/d/1hmTfiU-svbp91CFnnXsg8D1fJryomV9_=w1200"
+    },
+    {
+      "name": "lugar-experiencia-6954281d.jpg",
+      "image": "https://lh3.googleusercontent.com/d/1A-rhG3X1Tq4fXKhk0r05MTxA9HGf9oIr=w1200"
     }
-  ]
+  ],
+  "categoryImages": {
+    "Parrilla & Molcajetes": "https://lh3.googleusercontent.com/d/13euITxRxH7mVXDM_NUyu_HRLVpjtwFSB=w1200",
+    "Del mar": "https://lh3.googleusercontent.com/d/1tCt3Lmtpu5QOvCzc4mxtGpottaUg6Yto=w1200",
+    "Menú infantil": "https://lh3.googleusercontent.com/d/1YWGid_hjU8Ae3Z3LZCMy0sqpk3bRtKmZ=w1200",
+    "Cocteles & Destilados": "https://lh3.googleusercontent.com/d/1QaQCQRQkLiKxOSpDAnpYaahsZZ7p4K5f=w1200",
+    "Bebidas sin alcohol & Café": "https://lh3.googleusercontent.com/d/1QaQCQRQkLiKxOSpDAnpYaahsZZ7p4K5f=w1200",
+    "Cervezas": "https://lh3.googleusercontent.com/d/13euITxRxH7mVXDM_NUyu_HRLVpjtwFSB=w1200"
+  }
 }
