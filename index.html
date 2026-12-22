@@ -37,8 +37,8 @@ function render(){
  const cats=['Todas',...D.categories];
  document.getElementById('tabs').innerHTML=cats.map(c=>`<button class="tab ${c===cat?'on':''}" onclick="cat='${c.replace(/'/g,"\\'")}';render()">${c}</button>`).join('');
  const q=document.getElementById('q').value.toLowerCase();
- const items=D.items.filter(i=>i.active!==false&&(cat==='Todas'||i.category===cat)&&(i.name+' '+i.description).toLowerCase().includes(q));
- document.getElementById('list').innerHTML=items.length?items.map(i=>`<article class="item"><div><strong>${i.name}</strong>${i.tag?` <span class="tag">${i.tag}</span>`:''}<div class="desc">${i.description||i.category}</div></div><div class="price">${money(i.price)}${i.priceBottle?' / '+money(i.priceBottle):''}</div></article>`).join(''):'<p class="sub">Menú en actualización para esta categoría.</p>';
+ const items=D.items.filter(i=>i.active!==false&&(cat==='Todas'||i.category===cat)&&(i.name+' '+(i.subcategory||'')+' '+i.description).toLowerCase().includes(q));
+ document.getElementById('list').innerHTML=items.length?items.map(i=>`<article class="item"><div><strong>${i.name}</strong>${i.tag?` <span class="tag">${i.tag}</span>`:''}<div class="desc">${i.subcategory?i.subcategory+' · ':''}${i.description||i.category}</div></div><div class="price">${i.price===''&&i.priceBottle?'N/A':money(i.price)}${i.priceBottle?' / '+money(i.priceBottle):''}${i.tag==='por gramo'?' por gramo':''}</div></article>`).join(''):'<p class="sub">Menú en actualización para esta categoría.</p>';
  document.getElementById('info').innerHTML=`<h2 style="color:#fff;margin-top:0">Dirección y horario</h2><p>${D.settings.address}</p><p>${D.settings.hours}</p><p>Teléfono clientes: <a href="tel:${D.settings.phone}">${D.settings.phone}</a></p>`;
 }
 document.getElementById('q').addEventListener('input',render);load();
